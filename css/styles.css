@@ -2991,6 +2991,29 @@ footer {
   max-width: 220px;
 }
 
+@media (max-width: 768px) {
+  .award-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .award-copy,
+  .award-preview {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+
+  .award-preview { align-items: stretch; }
+
+  .award-certificate-thumb {
+    max-width: 100%;
+    max-height: 320px;
+    object-fit: contain;
+  }
+
+  .view-certificate-btn { max-width: none; }
+}
+
 .certificate-modal {
   position: fixed;
   inset: 0;
@@ -3222,7 +3245,7 @@ body.modal-open {
   .about .section-heading { text-align: left; }
   .education-cards { padding-left: 24px; }
   .education-cards::before { left: 18px; }
-  .edu-card::after { left: 12px; }
+  .edu-card::after { left: -6px; }
 }
 
   /* Mobile-specific refinements (<=768px) to improve spacing, centering, and readability */
@@ -3289,7 +3312,7 @@ body.modal-open {
     .about .social-links { justify-content: flex-start; }
 
     /* Reduce visual clutter of the timeline marker on small screens */
-    .edu-card::after { left: 8px; top: 20px; width: 10px; height: 10px; border-width: 2.5px; }
+    .edu-card::after { left: -8px; top: 20px; width: 10px; height: 10px; border-width: 2.5px; }
 
     /* Slightly larger heading and tighter line spacing for mobile */
     .about .section-heading { font-size: 1.5rem; line-height: 1.15; }
