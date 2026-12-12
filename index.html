@@ -90,7 +90,8 @@
             <h2><span id="role-typing" class="typed-role" aria-live="polite">Agentic AI Engineer</span></h2>
             <div class="hero-links">
                 <a href="#projects" class="btn">View Projects</a>
-                <a href="Athar-Sayed-Resume.pdf" download class="btn btn-outline">Download Resume</a>
+                <a href="#experience" class="btn btn-outline">View Experience</a>
+                <a href="Athar-Sayed-Resume.pdf" download class="btn btn-outline"><i class="fas fa-download" aria-hidden="true"></i> Resume</a>
             </div>
             <div class="hero-tools">
                 <button class="suit-toggle" type="button" data-suit-toggle aria-pressed="false" aria-label="Switch to Stealth suit theme">
@@ -100,7 +101,7 @@
             </div>
             <div class="hero-stats" role="list" aria-label="Quick facts">
                 <div class="stat" role="listitem">
-                    <div class="stat-value" data-target="2">0</div>
+                    <div class="stat-value" data-target="2" data-suffix="+">0</div>
                     <div class="stat-label">Years Experience</div>
                 </div>
                 <div class="stat" role="listitem">
@@ -247,6 +248,7 @@
                     </div>
                 </div>
             </div>
+
             <div class="project-card">
                 <div class="project-img">
                     <img src="images/Intellitube_project.png" alt="IntelliTube" loading="lazy" decoding="async">
@@ -267,71 +269,6 @@
                     <div class="project-links">
                         <a href="https://www.linkedin.com/feed/update/urn:li:activity:7334274390907412480/?originTrackingId=4nkGNnPzR1OIF7dV7xKMsg%3D%3D" target="_blank" class="project-link">Live Demo</a>
                         <a href="https://github.com/AtharSayed/Intellitube" target="_blank" class="project-link">Code</a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-img">
-                    <img src="images/crawlflow_dashboard.png" alt="CrawlFlow website crawling analytics dashboard" loading="lazy" decoding="async">
-                </div>
-                <div class="project-content">
-                    <h3>CrawlFlow: Website Crawling &amp; Analytics Pipeline</h3>
-                    <div class="project-meta">
-                        <span class="project-tag">Data Engineering</span>
-                        <span class="project-tag">Apache Airflow</span>
-                    </div>
-                    <ul class="project-details">
-                        <li>Built a configurable website-crawling pipeline that scales across sites listed in a YAML configuration.</li>
-                        <li>Orchestrated parallel crawling, content extraction, transformation, and aggregation with Apache Airflow dynamic task mapping.</li>
-                        <li>Extracted website sections and generated analytics-ready metrics in a shared JSON data contract.</li>
-                        <li>Created a decoupled Streamlit dashboard with website KPIs, content statistics, Plotly charts, and pipeline metadata.</li>
-                        <li>Packaged the pipeline and dashboard as reproducible Docker services.</li>
-                    </ul>
-                    <div class="project-links">
-                        <a href="https://github.com/AtharSayed/CrawlFlow" target="_blank" class="project-link">Code</a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-img">
-                    <img src="images/Placement-Analysis.png" alt="Academic Dashboard" loading="lazy" decoding="async">
-                </div>
-                <div class="project-content">
-                    <h3>Academic Dashboard Mtech Students </h3>
-                    <div class="project-meta">
-                        <span class="project-tag">Analytics</span>
-                        <span class="project-tag">Dashboard</span>
-                    </div>
-                    <ul class="project-details">
-                        <li>Collected and preprocessed academic and demographic data for 44 M.Tech students, ensuring 100% data accuracy through thorough cleaning and validation techniques.</li>
-                        <li>Analyzed data to extract key insights, leading to improved visualization strategies and highlighting trends in academic performance and participation.</li>
-                        <li>Designed and implemented over 10 interactive visualizations using tools like Matplotlib and Plotly to represent student metrics on a user-friendly dashboard.</li>
-                        <li>Deployed the dashboard on Streamlit Cloud, achieving seamless access and reducing manual reporting efforts by over 80%.</li>
-                    </ul>
-                    <div class="project-links">
-                        <a href="https://mpstme-mtech-talent-analytics.streamlit.app/" target="_blank" class="project-link">View</a>
-                        <a href="https://github.com/AtharSayed/PlcementAnalysis" target="_blank" class="project-link">Code</a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-img">
-                    <img src="images/Streampulse.png" alt="StreamPulse Dashboard" loading="lazy" decoding="async">
-                </div>
-                <div class="project-content">
-                    <h3>StreamPulse : Real-Time E-Commerce Transactions Dashboard</h3>
-                    <div class="project-meta">
-                        <span class="project-tag">Streaming</span>
-                        <span class="project-tag">Data Viz</span>
-                    </div>
-                    <ul class="project-details">
-                        <li>Built real-time e-commerce transaction monitoring system using Kafka + Spark Structured Streaming + Streamlit, processing 1,000+ events/min with <2s latency.</li>
-                        <li>Implemented end-to-end streaming pipeline: Kafka producer simulating e-commerce events → Spark job for data cleansing and aggregation → live-updating Plotly dashboard with dark theme.</li>
-                        <li>Built 8+ interactive visualizations showing real-time revenue, transactions per minute, top products, Total Sales by country , and customer geographic distribution using PySpark and Streamlit.</li>
-                    </ul>
-                    <div class="project-links">
-                        <a href="https://www.linkedin.com/posts/athar-sayed-8a6693202_apachekafka-bigdata-sparkstreaming-activity-7310008317928509441-TF7O?utm_source=share&utm_medium=member_desktop&rcm=ACoAADO22j4By0vVG_yQXUlKXzcIHVVHzmQ4rjU" target="_blank" class="project-link">View</a>
-                        <a href="https://github.com/AtharSayed/StreamPulse" target="_blank" class="project-link">Code</a>
                     </div>
                 </div>
             </div>
@@ -641,6 +578,61 @@
         <span>Building dependable AI systems and production software, from retrieval pipelines to cross-platform releases.</span>
     </p>
     <div class="experience-summary" role="group" aria-label="Career impact highlights">
+            <article class="summary-stat">
+                <span class="summary-stat__eyebrow">Partner onboarding</span>
+                <strong>6 stages</strong>
+                <span class="summary-stat__label">One connected AI-powered partner journey</span>
+                <div class="pipeline-visual" role="img" aria-label="Six onboarding stages: lead registration, eligibility screening, conversational engagement, document collection, validation, and operations workflows">
+                    <span class="pipeline-visual__stage">Lead registration</span>
+                    <span class="pipeline-visual__stage">Eligibility</span>
+                    <span class="pipeline-visual__stage">Conversation</span>
+                    <span class="pipeline-visual__stage">Documents</span>
+                    <span class="pipeline-visual__stage">Validation</span>
+                    <span class="pipeline-visual__stage">Operations</span>
+                </div>
+                <span class="summary-stat__context">LLM and voice-agent workflows connect partner engagement with document collection and review.</span>
+            </article>
+            <article class="summary-stat">
+                <span class="summary-stat__eyebrow">WhatsApp commerce</span>
+                <strong>5 steps</strong>
+                <span class="summary-stat__label">Dealer ordering from discovery to checkout</span>
+                <div class="pipeline-visual" role="img" aria-label="Five commerce stages: product discovery, catalogue browsing, variant selection, cart management, and order placement">
+                    <span class="pipeline-visual__stage">Discover</span>
+                    <span class="pipeline-visual__stage">Browse</span>
+                    <span class="pipeline-visual__stage">Choose variant</span>
+                    <span class="pipeline-visual__stage">Manage cart</span>
+                    <span class="pipeline-visual__stage">Place order</span>
+                </div>
+                <span class="summary-stat__context">Chat-based product discovery and ordering, backed by catalogue, pricing, and stock retrieval.</span>
+            </article>
+            <article class="summary-stat">
+                <span class="summary-stat__eyebrow">Document intelligence</span>
+                <strong>PAN + FSSAI</strong>
+                <span class="summary-stat__label">Two document types handled with OCR</span>
+                <div class="pipeline-visual" role="img" aria-label="Document processing stages: classify, preprocess image, extract information, validate format, and human review">
+                    <span class="pipeline-visual__stage">Classify</span>
+                    <span class="pipeline-visual__stage">Preprocess</span>
+                    <span class="pipeline-visual__stage">Extract</span>
+                    <span class="pipeline-visual__stage">Validate</span>
+                    <span class="pipeline-visual__stage">Human review</span>
+                </div>
+                <span class="summary-stat__context">Tesseract OCR supports classification, extraction, format checks, and human-in-the-loop review.</span>
+            </article>
+            <article class="summary-stat">
+                <span class="summary-stat__eyebrow">Messaging reliability</span>
+                <strong>7 capabilities</strong>
+                <span class="summary-stat__label">For dependable WhatsApp message processing</span>
+                <div class="reliability-visual" role="img" aria-label="Seven messaging capabilities: durable inbound handling, retries, idempotency, duplicate detection, webhook processing, delivery tracking, and reminders">
+                    <span class="reliability-visual__item">Durable inbound</span>
+                    <span class="reliability-visual__item">Retries</span>
+                    <span class="reliability-visual__item">Idempotency</span>
+                    <span class="reliability-visual__item">Duplicate detection</span>
+                    <span class="reliability-visual__item">Webhook processing</span>
+                    <span class="reliability-visual__item">Delivery tracking</span>
+                    <span class="reliability-visual__item">Reminders</span>
+                </div>
+                <span class="summary-stat__context">Secure bank-form submissions also use token identification, HMAC-SHA256 verification, and idempotent tracking.</span>
+            </article>
         <article class="summary-stat summary-stat--pipeline">
             <span class="summary-stat__eyebrow">End-to-end pipeline</span>
             <strong>7-stage</strong>
@@ -725,6 +717,77 @@
         </article>
     </div>
     <div class="timeline container">
+        <article class="timeline-item">
+            <div class="timeline-header">
+                <div class="role-company">
+                    <span class="company-logo-frame company-logo-frame--light">
+                        <img src="images/Bundl-AI-Logo.jpeg" alt="Bundl AI logo" class="company-logo" loading="lazy" decoding="async">
+                    </span>
+                    <div class="role-text">
+                        <h3 class="role-title">Lead AI Intern</h3>
+                        <span class="company-name">Bundl AI</span>
+                    </div>
+                </div>
+                <div class="timeline-meta">
+                    <span class="date">October 2026 — December 2026 (2 months)</span>
+                    <button class="download-btn" type="button" disabled aria-label="Bundl AI experience letter will be added later" title="Experience letter will be added later">
+                        <i class="fas fa-download" aria-hidden="true"></i><span>Letter</span>
+                    </button>
+                </div>
+            </div>
+            <section class="experience-toolkit" aria-label="Tools and expertise used in this role">
+                <h4 class="impact-label">Core tools &amp; expertise</h4>
+                <ul class="experience-specialties">
+                    <li>LLM-assisted workflows</li>
+                    <li>Voice agents</li>
+                    <li>Meta WhatsApp Cloud API</li>
+                    <li>REST APIs &amp; webhooks</li>
+                    <li>Event-driven integrations</li>
+                    <li>Supabase PostgreSQL &amp; Storage</li>
+                    <li>Tesseract OCR</li>
+                    <li>TypeScript</li>
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>Vercel</li>
+                </ul>
+            </section>
+            <section class="contributions" aria-label="Contributions and outcomes">
+                <div class="contributions-heading"><h4 class="impact-label">Projects &amp; contributions</h4><span class="contributions-count">14 contributions</span></div>
+                <ol class="contribution-list">
+                    <li class="contribution-entry">
+                        <span class="contribution-index" aria-hidden="true">01</span>
+                        <div>
+                            <h5>AI-Powered Partner Onboarding</h5>
+                            <ul class="experience-project-details">
+                                <li>Architected an AI-powered onboarding platform spanning lead registration, eligibility screening, conversational engagement, document collection, validation, and operations workflows.</li>
+                                <li>Integrated LLM-assisted workflows with voice-agent services and Meta WhatsApp Cloud API to automate partner engagement, document collection, and follow-ups.</li>
+                                <li>Built REST APIs, webhooks, and event-driven integrations connecting AI agents, Supabase, third-party services, and operations dashboards.</li>
+                                <li>Developed a Tesseract OCR pipeline for PAN/FSSAI classification, data extraction, validation, image preprocessing, and human-in-the-loop review.</li>
+                                <li>Implemented Supabase PostgreSQL and Storage for document lifecycle and versioning, eligibility states, and submission tracking.</li>
+                                <li>Optimized backend resource usage by replacing persistent SSE connections with polling, reducing connection overhead.</li>
+                                <li>Implemented reliable WhatsApp processing with durable inbound handling, retries, idempotency, duplicate detection, delivery tracking, and reminders.</li>
+                                <li>Integrated secure third-party bank-form submissions with token-based identification, HMAC-SHA256 signature verification, authenticated webhooks, and idempotent submission tracking.</li>
+                                <li>Established unit and integration testing workflows covering document extraction, OCR validation, HTTP endpoints, API health checks, and deployment readiness.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="contribution-entry">
+                        <span class="contribution-index" aria-hidden="true">02</span>
+                        <div>
+                            <h5>Agentic WhatsApp Commerce (Velocity)</h5>
+                            <ul class="experience-project-details">
+                                <li>Built a WhatsApp commerce platform for optical dealers, enabling product discovery, catalogue browsing, variant selection, cart management, and order placement through chat.</li>
+                                <li>Developed an LLM-powered commerce agent with tool calling to interpret dealer queries and retrieve catalogue, product, pricing, and stock information, with deterministic fallback handling.</li>
+                                <li>Integrated Meta WhatsApp Cloud API carousels and encrypted WhatsApp Flows for colour selection, product previews, quantity updates, cart management, and order placement.</li>
+                                <li>Built TypeScript/Node.js/Express APIs and Supabase/PostgreSQL integrations for catalogue/SKU retrieval, cart and order persistence, and database-side price revalidation.</li>
+                                <li>Implemented Flow encryption/decryption, webhook signature validation, inbound-message deduplication, image-thumbnail optimization, and Vercel deployment.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+        </article>
+
         <article class="timeline-item">
             <div class="timeline-header">
                 <div class="role-company">
