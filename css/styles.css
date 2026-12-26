@@ -2070,6 +2070,13 @@ section h2 span::after {
   font-weight: 500;
 }
 
+.role-description {
+  margin: 0;
+  color: var(--text-light);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
 .timeline-meta {
   display: flex;
   align-items: center;

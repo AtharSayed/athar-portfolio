@@ -719,6 +719,8 @@ nav ul li a:focus-visible {
   color: var(--hud-muted);
 }
 
+#experience .role-description { color: var(--hud-muted); }
+
 .company-logo {
   border: 1px solid rgba(0, 229, 255, 0.18);
   border-radius: 0;
@@ -989,6 +991,11 @@ nav ul li a:focus-visible {
 
 #experience .company-logo-frame--light .company-logo {
   mix-blend-mode: multiply;
+}
+
+#experience .company-logo--pwc {
+  object-fit: cover;
+  mix-blend-mode: normal;
 }
 
 #experience .company-logo-frame--dark .company-logo {
